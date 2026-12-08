@@ -52,6 +52,35 @@ An end-to-end population health analytics solution integrating R, U.S. Census AC
 🔗 **[Explore the Full Project](https://github.com/abenyarko/Montgomery-County-Housing-Affordability-Analysis)**
 
 
+
+<h2>🥍 Athlete Wellness & Readiness Analytics | 2026</h2>
+
+<p align="center">
+  <a href="https://github.com/abenyarko/Athlete-Wellness-Readiness-Analytics-2026">
+    <img src="https://raw.githubusercontent.com/abenyarko/Athlete-Wellness-Readiness-Analytics-2026/main/dashboard/Season_Overview_2026.png"
+         width="700"
+         alt="2026 Athlete Wellness and Readiness Power BI Dashboard">
+  </a>
+</p>
+
+<p align="center">
+A longitudinal athlete wellness and decision-support project analyzing
+<strong>1,445 survey responses</strong> from the 2026 NCAA Division I
+men's lacrosse season. Integrates <strong>R, survey-weighted regression,
+Rao–Scott testing, 1,000 bootstrap replicates, and individualized
+baseline Z-scores</strong> with interactive <strong>Power BI dashboards</strong>
+to explore wellness patterns across time, athletes, and playing positions.
+</p>
+
+<p align="center">
+  <a href="https://github.com/abenyarko/Athlete-Wellness-Readiness-Analytics-2026/tree/main/dashboard">
+    View All Six Power BI Dashboard Screenshots
+  </a>
+</p>
+
+🔗 **[Explore the Full 2026 Project](https://github.com/abenyarko/Athlete-Wellness-Readiness-Analytics-2026)**
+
+
 <h2>🏆 Sports Wellness Analytics</h2>
 
 <p align="center">
